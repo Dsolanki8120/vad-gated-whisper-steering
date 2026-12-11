@@ -1,0 +1,17 @@
+cat << 'EOF' > .gitignore
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS system files
+.DS_Store
+
+# Optional: keep benchmark_results.json tracked, ignore heavy binary weights if needed
+# artifacts/*.pt
+EOF

@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "hallucination_rate_pct": 57.14,
+    "code_mix_wer_pct": 68.23,
+    "p50_latency_ms": 604.03,
+    "p90_latency_ms": 620.98
+  },
+  "blind_steering": {
+    "hallucination_rate_pct": 0.0,
+    "code_mix_wer_pct": 98.8,
+    "p50_latency_ms": 251.35,
+    "p90_latency_ms": 274.73
+  },
+  "vad_gated_steering": {
+    "hallucination_rate_pct": 11.43,
+    "code_mix_wer_pct": 69.81,
+    "p50_latency_ms": 451.32,
+    "p90_latency_ms": 611.51
+  }
+}
